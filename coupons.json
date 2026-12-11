@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "coupons": [
     {"store": "Fred Meyer", "keywords": ["pickup", "delivery", "order"], "title": "$30 off Your First Pickup or Delivery Order of $75 or more", "savings": "Save $30.00 When You Spend $75.00", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["frozen", "food", "dairy"], "title": "Earn 4X Points on Frozen Food and Dairy Purchases on 12/9 -12/15. Points will load within 24 hrs", "savings": "Earn 4X Points on Frozen Food and Dairy Purchases on 12/9 -12/15. Points will load within 24 hrs", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["fresh", "floral"], "title": "FRI ONLY Save 25% on Fresh Floral", "savings": "Save 25%", "expires": "2026-12-11", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["delivery", "pickup"], "title": "No Delivery or Pickup Fee on Orders of $15 or More", "savings": "No Delivery or Pickup Fee on Orders of $15.00 or More", "expires": "2026-12-22", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["blackberries", "raspberries"], "title": "$2.49 Blackberries or Raspberries", "savings": "$2.49", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["nuts", "morsels"], "title": "Save 33% on Nuts or Morsels", "savings": "Save 33%", "expires": "2026-12-20", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["barilla", "pasta"], "title": "Save $0.50 on Barilla Pasta", "savings": "Save 50¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["kroger", "cheese"], "title": "$4.99 Kroger Cheese", "savings": "$4.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["haagen-dazs", "ice", "cream"], "title": "$2.99 Haagen-Dazs Ice Cream", "savings": "$2.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["general", "mills", "cereals"], "title": "SAVE $1.00 on 2 General Mills Cereals", "savings": "Save $1.00 on 2", "expires": "2027-01-14", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["spinach"], "title": "$2.99 STO Spinach", "savings": "$2.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["bread", "buns"], "title": "Save $1.00 on Nature's Own Bread or Buns", "savings": "Save $1.00", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["pillsbury", "refrigerated", "frozen"], "title": "SAVE $1.00 on 2 Pillsbury™ Refrigerated and Frozen", "savings": "Save $1.00 on 2", "expires": "2027-01-14", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["cheez-it", "club", "town", "house", "crackers"], "title": "$1.99 Cheez-It, Club or Town House Crackers", "savings": "$1.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["barilla", "pasta"], "title": "Save $0.50 on Barilla Pasta", "savings": "Save 50¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["thomas", "products"], "title": "Save 20% on any Thomas products PICKUP OR DELIVERY ONLY", "savings": "Save 20%", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["birds", "eye", "vegetables"], "title": "Save $0.50 on Birds Eye or C&W Vegetables", "savings": "Save 50¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["chobani", "greek", "yogurt"], "title": "Save $2.00 on 10 Chobani Greek Yogurt", "savings": "Save $2.00 on 10", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["bread", "buns"], "title": "Save $1.00 on Nature's Own Bread or Buns", "savings": "Save $1.00", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["pillsbury", "biscuits", "cookies", "pie", "crust"], "title": "Save $0.50 on Pillsbury Biscuits, Cookies or Pie Crust", "savings": "Save 50¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["mars", "candy"], "title": "$0.99 Mars Candy", "savings": "99¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["haagen-dazs", "ice", "cream"], "title": "$2.99 Haagen-Dazs Ice Cream", "savings": "$2.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["post", "cereal"], "title": "Save $1.50 on Post Small Size Cereal", "savings": "Save $1.50", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["general", "mills", "cereal"], "title": "Save $2.20 on General Mills Small-Size Cereal", "savings": "Save $2.20", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
     {"store": "Fred Meyer", "keywords": ["darigold", "butter"], "title": "Save $2.00 on Darigold Butter", "savings": "Save $2.00", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["dove", "bars", "minis"], "title": "Save $1.00 on Dove Bars or Dove Minis", "savings": "Save $1.00", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
-    {"store": "Fred Meyer", "keywords": ["general", "mills", "cereal"], "title": "Save $2.20 on General Mills Small-Size Cereal", "savings": "Save $2.20", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"}
+    {"store": "Fred Meyer", "keywords": ["lindt", "lindor", "ghirardelli"], "title": "$5.99 Lindt Lindor or Ghirardelli", "savings": "$5.99", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"},
+    {"store": "Fred Meyer", "keywords": ["birds", "eye", "vegetables"], "title": "Save $0.50 on Birds Eye or C&W Vegetables", "savings": "Save 50¢", "expires": "2026-12-15", "clipUrl": "https://www.fredmeyer.com/coupons"}
   ]
 }
