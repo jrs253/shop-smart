@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "coupons": [
+    {
+      "store": "Fred Meyer",
+      "keywords": ["points", "purchases", "gift", "cards"],
+      "title": "FRI ONLY 4X Points on Purchases on 12/18 excluding Gift Cards. Points will load within 24 hrs",
+      "savings": "FRI ONLY 4X Points on Purchases on 12/18 excluding Gift Cards. Points will load within 24 hrs",
+      "expires": "2026-12-18",
+      "clipUrl": "https://www.fredmeyer.com/coupons"
+    },
+    {
+      "store": "Fred Meyer",
+      "keywords": ["pickup", "delivery", "order"],
+      "title": "$30 off Your First Pickup or Delivery Order of $75 or more",
+      "savings": "Save $30.00 When You Spend $75.00",
+      "expires": "2027-01-19",
+      "clipUrl": "https://www.fredmeyer.com/coupons"
+    },
+    {
+      "store": "Fred Meyer",
+      "keywords": ["delivery", "pickup", "fee", "orders"],
+      "title": "No Delivery or Pickup Fee on Orders of $15 or More",
+      "savings": "No Delivery or Pickup Fee on Orders of $15.00 or More",
+      "expires": "2026-12-22",
+      "clipUrl": "https://www.fredmeyer.com/coupons"
+    },
+    {
+      "store": "Fred Meyer",
+      "keywords": ["boost", "annual", "membership"],
+      "title": "Save 50% on Boost Annual Membership",
+      "savings": "Save 50%",
+      "expires": "2027-01-05",
+      "clipUrl": "https://www.fredmeyer.com/coupons"
+    },
     {
       "store": "Fred Meyer",
       "keywords": ["cuties", "seedless", "mandarins"],
@@ -67,14 +99,6 @@
     },
     {
       "store": "Fred Meyer",
-      "keywords": ["dr", "pepper"],
-      "title": "Save $1.00 on 2 Dr Pepper",
-      "savings": "Save $1.00 on 2",
-      "expires": "2027-01-19",
-      "clipUrl": "https://www.fredmeyer.com/coupons"
-    },
-    {
-      "store": "Fred Meyer",
       "keywords": ["tillamook", "chunk", "cheese"],
       "title": "$7.99 Tillamook Chunk Cheese",
       "savings": "$7.99",
@@ -135,30 +159,6 @@
       "title": "Buy 3, Save $3 on Lunchables and Capri Sun PICKUP OR DELIVERY ONLY",
       "savings": "Save $3.00 on 3",
       "expires": "2026-12-22",
-      "clipUrl": "https://www.fredmeyer.com/coupons"
-    },
-    {
-      "store": "Fred Meyer",
-      "keywords": ["birds", "eye", "frozen", "vegetables"],
-      "title": "$1.49 Birds Eye Frozen Vegetables",
-      "savings": "$1.49",
-      "expires": "2026-12-29",
-      "clipUrl": "https://www.fredmeyer.com/coupons"
-    },
-    {
-      "store": "Fred Meyer",
-      "keywords": ["kroger", "egg", "nog"],
-      "title": "Save $0.50 on Kroger Egg Nog",
-      "savings": "Save 50¢",
-      "expires": "2026-12-29",
-      "clipUrl": "https://www.fredmeyer.com/coupons"
-    },
-    {
-      "store": "Fred Meyer",
-      "keywords": ["toll", "house", "cookie", "dough", "morsels"],
-      "title": "$3.49 Toll House Cookie Dough or Morsels",
-      "savings": "$3.49",
-      "expires": "2026-12-29",
       "clipUrl": "https://www.fredmeyer.com/coupons"
     }
   ]
